@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Dog Nala</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f0eb;
+        }
+
+
+        a:hover, a:focus {
+            color: red;
+            text-decoration: underline;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 5px;
+        }
+
+        th {
+            background-color: lightgray;
+        }
+
+
+        .special {
+            font-family: "Courier New", monospace;
+        }
+        .skip-link {
+    position: absolute;
+        left: -999px;
+    }
+
+        .skip-link:focus {
+            left: 10px;
+            top: 10px;
+            background: yellow;
+            padding: 5px;
+        }
+
+    </style>
+
+    
+</head>
+
+<body>
+<a href="#main-content" class="skip-link" aria-label="Skip to main content">Skip to main content</a>
+
+<header><h1>Meet Nala</h1></header>
+
+<main id = "main-content">
+    <h2>About My Dog</h2>
+    <p>Hello! This page is all about my <strong>amazing dog</strong>, Nala. She is <em>11 years old</em> and a mix between a Brown Lab and an American Bulldog.</p>
+    <p>Nala's favorite activities include eating (a lot!), going on long walks, and sun bathing.</p>
+    <p>Nala drinks lots of H<sub>2</sub>O, especially on hot days where her black fur absorbs all the heat from the sun.</p>
+    <p>Nala can sleep all day, but on days where she goes to the creek her energy = 10<sup>10</sup>!</p>
+    <p>Learn more about dogs by visiting 
+        <a href="https://www.akc.org/" target="_blank">American Kennel Club website (opens in new tab)</a>.
+    </p>
+
+<!-- Simple Image -->
+
+<img src="https://images.unsplash.com/photo-1602941953280-ea523175bcfc?q=80&w=742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Black Labrador dog sitting outdoors" width="400">
+
+<h2>Nala's Favorite Things</h2>
+
+<!-- Unordered List -->
+<ul>
+    <li>Treats</li>
+    <li>Sun Baths</li>
+    <li>Walks</li>
+    <li>Begging for treats</li>
+</ul>
+
+<h2>Day in the Life</h2>
+<!-- Ordered List -->
+<ol>
+    <li>Wake up</li>
+    <li>Eat</li>
+    <li>Sun Bathe</li>
+    <li>Eat</li>
+    <li>Walk</li>
+    <li>Beg</li>
+    <li>Cuddle</li>
+    <li>Dessert Treat</li>
+    <li>Sleep</li>
+</ol>
+
+<!-- Table -->
+<h2>Weekly Dog Schedule</h2>
+
+<table>
+    <tr>
+        <th scope="col">Day</th>
+        <th scope="col">Activity</th>
+        <th scope="col">Duration</th>
+    </tr>
+    <tr>
+        <th scope="row">Monday</th>
+        <td>Walk</td>
+        <td>30 mins</td>
+    </tr>
+    <tr>
+        <th scope="row">Tuesday</th>
+        <td>Play</td>
+        <td>1 hour</td>
+    </tr>
+    <tr>
+        <th scope="row">Wednesday</th>
+        <td>Sleeping</td>
+        <td>12 hours</td>
+    </tr>
+</table>
+
+<!-- Complex Image -->
+
+<h2>Nala at the Creek</h2>
+
+<img src="https://images.unsplash.com/photo-1653638231803-7e5f64284608?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8YmxhY2slMjBsYWIlMjBpbiUyMHdhdGVyfGVufDB8fDB8fHww" alt="Nala walking near a creek during a walk, described below" aria-describedby="creek-desc" width="400">
+
+<p id="creek-desc" class = "special">
+This image represents a typical walk at the creek where Nala spends time exploring, walking through shallow water, and relaxing in the sun. The environment includes natural terrain, water, and open space for activity.
+</p>
+
+
+<!-- Form -->
+<h2>Dog Fan Form</h2>
+
+<form>
+    <label for="name">Your Name:</label><br>
+    <input type="text" id="name" name="name"><br><br>
+
+    <fieldset>
+        <legend>I identify as: (check all that apply)</legend>
+        <label><input type="checkbox" name="identity" value="dog-owner"> A dog owner</label><br>
+        <label><input type="checkbox" name="identity" value="dog-lover"> A dog lover</label><br>
+        <label><input type="checkbox" name="identity" value="nala-fan"> A Nala fan specifically</label><br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Favorite Dog Activity:</legend>
+        <label><input type="radio" name="activity" value="play"> Play</label><br>
+        <label><input type="radio" name="activity" value="sleep"> Sleep</label><br>
+        <label><input type="radio" name="activity" value="eat"> Eat</label><br>
+        <label><input type="radio" name="activity" value="sun bathe"> Sun Bathe</label><br>
+    </fieldset>
+
+    <button type="submit" aria-label="submit the dog fan form">Submit</button>
+</form>
+
+</main>
+</body>
+</html>
